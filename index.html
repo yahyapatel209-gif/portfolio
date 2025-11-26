@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yahya – University Admission Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #0a0a0f;
+    color: #e0e0e0;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #4a00e0, #8e2de2);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 20px;
+    position: relative;
+}
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.5em;
+    margin: 0;
+    line-height: 1.2;
+}
+.hero p {
+    font-size: 1.5em;
+    margin: 20px 0 40px;
+    max-width: 700px;
+}
+.hero .button {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ffffff;
+    color: #4a00e0;
+    font-weight: 700;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.hero .button:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(74,0,224,0.5);
+}
+
+/* Section Styles */
+section {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 50px 40px;
+    background: #12121a;
+    border-radius: 40px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+}
+
+/* Card Styles */
+ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+ul li {
+    background: linear-gradient(135deg, #1f1f2e, #3a3a5c);
+    padding: 30px 25px;
+    border-radius: 35px 15px 50px 20px; 
+    font-weight: 500;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+    text-align: center;
+    color: #80d8ff;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+ul li:hover {
+    transform: translateY(-10px) scale(1.05) rotate(-1deg);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.9);
+    background: linear-gradient(135deg, #3a3a5c, #6a00f4);
+}
+
+/* Buttons */
+a.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #4a00e0, #8e2de2);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px rgba(74,0,224,0.7);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+a.button:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(74,0,224,0.9);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #4a00e0, #8e2de2);
+    color: white;
+    font-weight: bold;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    margin-top: 60px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    h1 { font-size: 2.5em; }
+    .hero p { font-size: 1.2em; }
+    section { margin: 30px 20px; padding: 35px; }
+    ul { grid-template-columns: 1fr; gap: 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<div class="hero"></div>
+
+<style>
+.hero {
+    background: url('intro.png') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    position: relative;
+}
+</style>
+
+
+<!-- About Section -->
+<section id="about">
+    <h2>About</h2>
+    <p>This website helps students navigate the university admission process successfully. Explore tips, strategies, and advice to make your application smooth and effective.</p>
+</section>
+
+<!-- How to Prepare Section -->
+<section id="prepare">
+    <h2>How to Prepare</h2>
+    <ul>
+        <li>Understand university admission requirements.</li>
+        <li>Prepare transcripts, recommendation letters, and personal statements.</li>
+        <li>Practice for entrance exams and language tests.</li>
+        <li>Research scholarships and application deadlines.</li>
+    </ul>
+</section>
+
+<!-- Tips & Strategies Section -->
+<section id="tips">
+    <h2>Tips & Strategies</h2>
+    <ul>
+        <li><strong>Personal Statement:</strong> Be honest, clear, and highlight your strengths.</li>
+        <li><strong>Time Management:</strong> Schedule preparation alongside daily tasks.</li>
+        <li><strong>Interview Advice:</strong> Practice common questions and stay confident.</li>
+        <li><strong>Mistakes to Avoid:</strong> Don’t submit incomplete forms or miss deadlines.</li>
+    </ul>
+</section>
+
+<!-- General Advice Section -->
+<section id="advice">
+    <h2>General Advice</h2>
+    <p>Start early, stay organized, and seek guidance from mentors. Focus on building skills, crafting a strong personal statement, and practicing interviews. Consistent effort leads to success.</p>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>If you have questions or need guidance, email me at 
+       <a href="mailto:yahyapatel0105@gmail.com" style="color: #80d8ff; text-decoration: underline;">
+           yahyapatel0105@gmail.com
+       </a>
+    </p>
+</section>
+
+
+<footer>
+    &copy; 2025 Yahya – Helping Students Achieve University Goals
+</footer>
+
+</body>
+</html>
+
+</div>
+
+<style>
+.hero {
+    
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 20px;
+    position: relative;
+}
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3.5em;
+    margin: 0;
+    line-height: 1.2;
+}
+.hero p {
+    font-size: 1.5em;
+    margin: 20px 0 40px;
+    max-width: 700px;
+}
+
+
+.hero .button:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(74,0,224,0.5);
+}
+</style> 
